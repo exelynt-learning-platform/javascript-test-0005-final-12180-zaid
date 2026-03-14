@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>js test 05</title>
+  </head>
+  <body>
+    <script>
+      function printPattern() {
+        let n = 5;
+        let num = 1;
+
+        for (let i = 1; i <= n; i++) {
+          let line = "";
+
+          for (let j = 1; j <= i; j++) {
+            line += num;
+            if (j < i) line += " ";
+            num++;
+          }
+
+          console.log(line);
+        }
+      }
+
+      printPattern();
+    </script>
+  </body>
+</html>
